@@ -1,0 +1,622 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Himalayan Mountains | Explore India</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #f4f7f5;
+    color: #263238;
+}
+
+/* HEADER */
+
+header {
+    background: linear-gradient(120deg,#102f45,#247b83);
+    color: white;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+header h1 {
+    font-size: 48px;
+    margin-bottom: 15px;
+}
+
+header p {
+    font-size: 18px;
+    color: #d8eeee;
+}
+
+/* NAVBAR */
+
+nav {
+    background: #102f3d;
+    padding: 18px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #ffd180;
+}
+
+/* INTRO */
+
+.intro {
+    text-align: center;
+    padding: 55px 20px;
+}
+
+.intro h2 {
+    font-size: 32px;
+    color: #17645f;
+    margin-bottom: 18px;
+}
+
+.intro p {
+    max-width: 850px;
+    margin: auto;
+    line-height: 1.9;
+    color: #555;
+}
+
+/* MAIN SECTION */
+
+.container {
+    max-width: 1150px;
+    margin: auto;
+    padding: 20px;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 30px;
+    color: #17645f;
+    margin: 35px 0;
+}
+
+/* CARDS */
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(280px,1fr));
+    gap: 25px;
+}
+
+.card {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px #00000015;
+    transition: .3s;
+}
+
+.card:hover {
+    transform: translateY(-7px);
+}
+
+.card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+}
+
+.card-content {
+    padding: 22px;
+}
+
+.card h3 {
+    color: #17645f;
+    margin-bottom: 12px;
+    font-size: 21px;
+}
+
+.card p {
+    color: #666;
+    line-height: 1.7;
+    font-size: 14px;
+}
+
+.card button {
+    background: #17645f;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 7px;
+    cursor: pointer;
+    margin-top: 18px;
+}
+
+.card button:hover {
+    background: #103c39;
+}
+
+/* DETAILS */
+
+.details {
+    display: none;
+    background: white;
+    margin-top: 30px;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px #00000015;
+    line-height: 1.9;
+}
+
+.details img {
+    width: 100%;
+    max-height: 350px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin: 15px 0;
+}
+
+.details h2 {
+    color: #17645f;
+    margin-bottom: 15px;
+}
+
+.details h3 {
+    color: #247b78;
+    margin-top: 18px;
+}
+
+.details ul {
+    padding-left: 25px;
+}
+
+.close-btn {
+    background: #b84242;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-bottom: 15px;
+}
+
+/* EXTRA INFORMATION */
+
+.info-box {
+    background: #e4f0ec;
+    padding: 30px;
+    margin-top: 40px;
+    border-radius: 15px;
+    line-height: 1.9;
+}
+
+.info-box h2 {
+    color: #17645f;
+    margin-bottom: 15px;
+}
+
+/* FOOTER */
+
+footer {
+    background: #102f3d;
+    color: white;
+    text-align: center;
+    padding: 30px;
+    margin-top: 50px;
+}
+
+@media(max-width:600px) {
+    header h1 {
+        font-size: 32px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 7px;
+    }
+
+    .details {
+        padding: 18px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Himalayan Mountains</h1>
+    <p>Explore the World's Youngest and Highest Mountain System</p>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#ranges">Mountain Ranges</a>
+    <a href="#peaks">Famous Peaks</a>
+    <a href="#about">About</a>
+</nav>
+
+<section class="intro" id="home">
+
+    <h2>Discover The Himalayas</h2>
+
+    <p>
+    The Himalayas are one of the most spectacular mountain
+    systems in the world. They are young fold mountains
+    located in the northern part of India. They separate
+    the Indian subcontinent from the Tibetan Plateau.
+    They are important for climate, rivers, forests,
+    biodiversity and tourism.
+    </p>
+
+</section>
+
+<div class="container" id="ranges">
+
+<h2 class="section-title">Three Main Himalayan Ranges</h2>
+
+<div class="cards">
+
+<!-- GREATER HIMALAYAS -->
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=900"
+alt="Greater Himalayas">
+
+<div class="card-content">
+
+<h3>1. Greater Himalayas (Himadri)</h3>
+
+<p>
+The highest and northernmost continuous range
+of the Himalayas, known for its snow-covered peaks.
+</p>
+
+<button onclick="showDetails('greater')">
+Explore Greater Himalayas
+</button>
+
+</div>
+</div>
+
+<!-- LESSER HIMALAYAS -->
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?w=900"
+alt="Lesser Himalayas">
+
+<div class="card-content">
+
+<h3>2. Lesser Himalayas (Himachal)</h3>
+
+<p>
+The middle Himalayan range, famous for
+beautiful valleys, forests and hill stations.
+</p>
+
+<button onclick="showDetails('lesser')">
+Explore Lesser Himalayas
+</button>
+
+</div>
+</div>
+
+<!-- SHIWALIK -->
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1500534623283-312aade485b7?w=900"
+alt="Shiwalik Range">
+
+<div class="card-content">
+
+<h3>3. Shiwalik Range</h3>
+
+<p>
+The outermost and lowest Himalayan range,
+formed mainly from unconsolidated sediments.
+</p>
+
+<button onclick="showDetails('shiwalik')">
+Explore Shiwalik Range
+</button>
+
+</div>
+</div>
+
+</div>
+
+<!-- GREATER DETAILS -->
+
+<div class="details" id="greater">
+
+<button class="close-btn" onclick="closeDetails()">Close ×</button>
+
+<h2>Greater Himalayas (Himadri)</h2>
+
+<img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=1000"
+alt="Greater Himalayan Snow Peaks">
+
+<p>
+The Greater Himalayas, also called Himadri,
+form the highest and northernmost continuous
+range of the Himalayan mountain system.
+They contain some of the world's highest peaks.
+</p>
+
+<h3>Height and Location</h3>
+
+<ul>
+<li>Average elevation: About 6,000 metres.</li>
+<li>Location: Northernmost Himalayan range.</li>
+<li>It extends across the Himalayan region.</li>
+<li>Contains permanently snow-covered peaks.</li>
+</ul>
+
+<h3>Important Features</h3>
+
+<ul>
+<li>Highest Himalayan mountain range.</li>
+<li>Contains glaciers and snowfields.</li>
+<li>Many peaks remain snow-covered throughout the year.</li>
+<li>Source region of several Himalayan rivers.</li>
+</ul>
+
+<h3>Famous Peaks</h3>
+
+<img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?w=1000"
+alt="Snow Covered Mountain Peaks">
+
+<ul>
+<li>Kangchenjunga – 8,586 metres.</li>
+<li>Nanda Devi – 7,816 metres.</li>
+<li>Kamet – 7,756 metres.</li>
+<li>Mount Everest – 8,849 metres (Nepal).</li>
+</ul>
+
+<h3>Important Glaciers</h3>
+
+<img src="https://images.unsplash.com/photo-1464278533981-50106e6176b1?w=1000"
+alt="Mountain Glacier">
+
+<ul>
+<li>Gangotri Glacier</li>
+<li>Yamunotri Glacier</li>
+<li>Siachen Glacier</li>
+<li>Zemu Glacier</li>
+</ul>
+
+<h3>Importance</h3>
+
+<p>
+The Greater Himalayas influence India's climate,
+provide freshwater through glaciers and rivers,
+and support unique mountain ecosystems.
+</p>
+
+</div>
+
+<!-- LESSER DETAILS -->
+
+<div class="details" id="lesser">
+
+<button class="close-btn" onclick="closeDetails()">Close ×</button>
+
+<h2>Lesser Himalayas (Himachal)</h2>
+
+<img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?w=1000"
+alt="Lesser Himalayas">
+
+<p>
+The Lesser Himalayas, also known as Himachal,
+lie south of the Greater Himalayas.
+This range is known for its beautiful valleys,
+forests and popular hill stations.
+</p>
+
+<h3>Height and Location</h3>
+
+<ul>
+<li>Average elevation: About 3,700–4,500 metres.</li>
+<li>Width: Generally about 50 km.</li>
+<li>Located between Himadri and Shiwalik.</li>
+</ul>
+
+<h3>Important Mountain Ranges</h3>
+
+<img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=1000"
+alt="Mountain Landscape">
+
+<ul>
+<li>Pir Panjal Range</li>
+<li>Dhauladhar Range</li>
+<li>Mahabharat Range</li>
+</ul>
+
+<h3>Famous Hill Stations</h3>
+
+<img src="https://images.unsplash.com/photo-1500534623283-312aade485b7?w=1000"
+alt="Mountain Hill Station">
+
+<ul>
+<li>Shimla</li>
+<li>Mussoorie</li>
+<li>Nainital</li>
+<li>Manali</li>
+<li>Dalhousie</li>
+</ul>
+
+<h3>Important Valleys</h3>
+
+<ul>
+<li>Kashmir Valley</li>
+<li>Kangra Valley</li>
+<li>Kullu Valley</li>
+</ul>
+
+<h3>Importance</h3>
+
+<p>
+The Lesser Himalayas are important for tourism,
+forests, agriculture, biodiversity and human settlements.
+They are also home to many beautiful mountain valleys.
+</p>
+
+</div>
+
+<!-- SHIWALIK DETAILS -->
+
+<div class="details" id="shiwalik">
+
+<button class="close-btn" onclick="closeDetails()">Close ×</button>
+
+<h2>Shiwalik Range</h2>
+
+<img src="https://images.unsplash.com/photo-1500534623283-312aade485b7?w=1000"
+alt="Shiwalik Mountains">
+
+<p>
+The Shiwalik Range is the outermost and southernmost
+range of the Himalayas. It is the lowest of the
+three main Himalayan ranges.
+</p>
+
+<h3>Height and Location</h3>
+
+<ul>
+<li>Average elevation: About 900–1,100 metres.</li>
+<li>Width: Approximately 10–50 km.</li>
+<li>Located south of the Lesser Himalayas.</li>
+<li>It extends across the outer Himalayan region.</li>
+</ul>
+
+<h3>Important Features</h3>
+
+<img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=1000"
+alt="Himalayan Foothills">
+
+<ul>
+<li>Made up of unconsolidated sediments.</li>
+<li>Contains gravel, sand and rocks.</li>
+<li>Relatively low mountain slopes.</li>
+<li>Subject to erosion.</li>
+</ul>
+
+<h3>Important Valleys (Duns)</h3>
+
+<ul>
+<li>Dehra Dun</li>
+<li>Kotli Dun</li>
+<li>Patli Dun</li>
+</ul>
+
+<h3>Importance</h3>
+
+<p>
+The Shiwalik Range is important for its forests,
+foothill ecosystems and river valleys.
+The longitudinal valleys between the Shiwalik
+and Lesser Himalayas are known as Duns.
+</p>
+
+</div>
+
+<!-- FAMOUS PEAKS -->
+
+<section class="info-box" id="peaks">
+
+<h2>Famous Peaks of the Himalayas</h2>
+
+<p>
+<strong>1. Kangchenjunga:</strong> 8,586 metres.
+The highest mountain peak in India.
+</p>
+
+<p>
+<strong>2. Nanda Devi:</strong> 7,816 metres.
+One of the highest peaks located entirely in India.
+</p>
+
+<p>
+<strong>3. Kamet:</strong> 7,756 metres.
+Located in Uttarakhand.
+</p>
+
+<p>
+<strong>4. Mount Everest:</strong> 8,849 metres.
+The world's highest mountain, located in Nepal.
+</p>
+
+</section>
+
+<section class="info-box" id="about">
+
+<h2>Importance of the Himalayas</h2>
+
+<ul>
+<li>Protect India from cold winds coming from Central Asia.</li>
+<li>Influence the monsoon and rainfall patterns.</li>
+<li>Provide water through glaciers and rivers.</li>
+<li>Support forests and wildlife.</li>
+<li>Promote tourism and adventure activities.</li>
+<li>Support the livelihoods of mountain communities.</li>
+</ul>
+
+</section>
+
+</div>
+
+<footer>
+<p>© 2026 Himalayan Mountains | Educational Geography Project</p>
+<p>Explore • Learn • Discover</p>
+</footer>
+
+<script>
+
+function showDetails(id) {
+
+    closeDetails();
+
+    const section = document.getElementById(id);
+
+    section.style.display = "block";
+
+    section.scrollIntoView({
+        behavior: "smooth",
+        block: "start"
+    });
+}
+
+function closeDetails() {
+
+    document.querySelectorAll(".details").forEach(function(item) {
+        item.style.display = "none";
+    });
+
+}
+
+</script>
+
+</body>
+</html>
